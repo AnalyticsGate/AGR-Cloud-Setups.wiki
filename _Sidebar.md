@@ -6,6 +6,7 @@
 
 ### Installation
 
+* System requirements
 * Install with Installer
 * Uninstall with Installer
 * Manual Installation
