@@ -1,1 +1,1 @@
-Welcome to the AGR-Cloud-Setups wiki!
+Welcome to the AnalyticsGate Cloud Reporting Documentation Page.
