@@ -12,6 +12,8 @@
 
 # Important notes
 
+A service user with administration rights should be set up for the installation under which the services to be installed run.
+
 On Windoes Server 2012 and Windoes Server 2012 R2 the installation of the Microsoft Visual C++ Redistributable package is required.
 [https://aka.ms/vs/17/release/vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 
