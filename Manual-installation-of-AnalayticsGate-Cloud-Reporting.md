@@ -10,7 +10,7 @@
 10. Select 6 to start all services manually. Go through the submenu from 1 to 4.
 11. Select 13 to create the desktop link.
 
-# Important notes
+## Important notes
 
 A service user with administration rights should be set up for the installation under which the services to be installed run.
 
