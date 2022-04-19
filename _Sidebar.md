@@ -2,7 +2,7 @@
 
 ### Downloads
 
-
+[Releases](https://github.com/AnalyticsGate/AGR-Cloud-Setups/releases)
 
 ### Installation
 
@@ -11,6 +11,4 @@
 * Manual Installation
 * Manual Uninstallation
 
-### General
-
-### General
+### FAQ
