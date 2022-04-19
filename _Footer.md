@@ -1,1 +1,1 @@
-[AnalyticsGate Home](https://home.analyticsgate.com)
+<a href="https://home.analyticsgate.com" target="_blank">AnalyticsGate Home</a>
