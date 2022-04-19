@@ -26,4 +26,4 @@ The default link to open the meagment console is [https://localhost:40267](https
 
 Inserting text into an old Windows console
 
-<img align="left" height="280px" src="WindowsCMDPaste.png">
+![Demo](https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/WindowsCMDPaste.png)
