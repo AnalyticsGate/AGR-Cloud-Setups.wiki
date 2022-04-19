@@ -1,4 +1,4 @@
-1. Transfer the portable zip file to the desktop.
+1. Transfer the portable zip file to the desktop or a other local location.
 2. Extract the zip file.
 3. Rename the unzip folder to "AGCloudReporting".
 4. Copy the unzip folder to "C:\Program Files" or "C:\Programme".
