@@ -6,7 +6,7 @@
 
 ### Installation
 
-* System requirements
+* [System requirements](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/System-requirements-for-AnalyticsGate-Cloud-Reporting)
 * Install with Installer
 * Uninstall with Installer
 * Manual Installation
