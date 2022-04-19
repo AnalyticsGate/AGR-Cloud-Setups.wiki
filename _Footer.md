@@ -1,1 +1,1 @@
-- [AnalyticsGate Home](https://home.analyticsgate.com)
+[AnalyticsGate Home](https://home.analyticsgate.com)
