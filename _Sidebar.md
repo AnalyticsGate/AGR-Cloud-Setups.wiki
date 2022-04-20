@@ -33,3 +33,5 @@
 * [MailServer](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-MailServer)
 
 ### FAQ
+
+* [Install Errors](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Install-Errors)
