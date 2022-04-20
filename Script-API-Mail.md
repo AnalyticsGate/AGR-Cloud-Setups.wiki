@@ -1,4 +1,3 @@
-# Mail Settings
 ## active
 
 **Description**
