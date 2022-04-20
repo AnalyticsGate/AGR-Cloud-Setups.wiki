@@ -16,7 +16,7 @@ This parameter contains a flexible JSON script. it can be different depending on
 	    }
     }
 
-* [Distribute over Mail](./mail.html)
-* [Distribute to Filesystem](./file.html)
-* [Distribute over FTP](./ftp.html)
-* [Send a status message with a Messenger](./messenger.html) (at the time Teams or Slack )
+* [Distribute over Mail](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Mail)
+* [Distribute to Filesystem](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-File)
+* [Distribute over FTP](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Ftp)
+* [Send a status message with a Messenger](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Messenger) (at the time Teams or Slack )
