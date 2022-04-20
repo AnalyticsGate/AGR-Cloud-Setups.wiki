@@ -1,5 +1,3 @@
-# Distribute Settings
-
 ## Distribute
 
 **Description**
