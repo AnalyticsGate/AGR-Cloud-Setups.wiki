@@ -1,4 +1,3 @@
-# Report Settings
 ## general
 
 **Description**
