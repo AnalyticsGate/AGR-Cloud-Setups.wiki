@@ -30,9 +30,9 @@ The delivery path to the file system. Must be a lib path.
 **Description**
 
 The delivery mode, the following modes are possible.
-*CreateOnly:* Creating a new report is allowed. This report may not overwrite an existing report.
-*Overwrite:* New creation of a report is allowed. This report may even overwrite an existing report.
-*DeleteAllFirst:* Creation of a new report is allowed. An already existing report is deleted first.
+* *CreateOnly:* Creating a new report is allowed. This report may not overwrite an existing report.
+* *Overwrite:* New creation of a report is allowed. This report may even overwrite an existing report.
+* *DeleteAllFirst:* Creation of a new report is allowed. An already existing report is deleted first.
 
 **Required:** Yes
 
