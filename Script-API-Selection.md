@@ -1,4 +1,3 @@
-# Selections Settings
 ## type
 
 **Description**
