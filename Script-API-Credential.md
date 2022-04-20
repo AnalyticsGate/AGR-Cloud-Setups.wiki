@@ -1,5 +1,3 @@
-# Credential Settings
-
 ## type
 
 **Description**
