@@ -12,8 +12,24 @@
 * [Manual Installation](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Manual-installation-of-AnalayticsGate-Cloud-Reporting)
 * [Manual Uninstallation](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Manual-uninstallation-of-AnalayticsGate-Cloud-Reporting)
 
-### Script API
+### JSON - Script API Objects
 
-
+* Overview
+* Config
+* Task
+* Report
+* Connection
+* Credential
+* Thumbprint
+* Server
+* General
+* Template
+* Selection
+* Distribute
+* File
+* Ftp
+* Messenger
+* Mail
+* Mailserver
 
 ### FAQ
