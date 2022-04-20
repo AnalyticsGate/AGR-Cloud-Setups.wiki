@@ -1,5 +1,3 @@
-# Connections Settings
-
 ## serverUri
 
 **Description**
