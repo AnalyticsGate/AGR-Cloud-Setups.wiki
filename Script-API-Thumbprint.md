@@ -1,4 +1,3 @@
-# Thumbprint Settings
 ## url
 
 **Description**
