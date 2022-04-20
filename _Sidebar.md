@@ -30,6 +30,6 @@
 * Ftp
 * Messenger
 * Mail
-* Mailserver
+* MailServer
 
 ### FAQ
