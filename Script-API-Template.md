@@ -1,4 +1,3 @@
-# Template Settings
 ## input
 
 **Description**
