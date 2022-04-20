@@ -1,4 +1,3 @@
-# FTP Settings
 ## active
 
 **Description**
