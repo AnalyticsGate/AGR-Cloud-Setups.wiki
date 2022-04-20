@@ -14,22 +14,22 @@
 
 ### JSON - Script API Objects
 
-* Overview
-* Config
-* Task
-* Report
-* Connection
-* Credential
-* Thumbprint
-* Server
-* General
-* Template
-* Selection
-* Distribute
-* File
-* Ftp
-* Messenger
-* Mail
-* MailServer
+* [Overview](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Overview)
+* [Config](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Config)
+* [Task](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Task)
+* [Report](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Report)
+* [Connection](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Connection)
+* [Credential](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Credential)
+* [Thumbprint](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Thumbprint)
+* [Server](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Server)
+* [General](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-General)
+* [Template](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Template)
+* [Selection](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Selection)
+* [Distribute](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Distribute)
+* [File](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-File)
+* [Ftp](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Ftp)
+* [Messenger](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Messenger)
+* [Mail](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Mail)
+* [MailServer](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-MailServer)
 
 ### FAQ
