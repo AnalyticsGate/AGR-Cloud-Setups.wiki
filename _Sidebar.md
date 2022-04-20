@@ -12,4 +12,8 @@
 * [Manual Installation](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Manual-installation-of-AnalayticsGate-Cloud-Reporting)
 * [Manual Uninstallation](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Manual-uninstallation-of-AnalayticsGate-Cloud-Reporting)
 
+### Script API
+
+
+
 ### FAQ
