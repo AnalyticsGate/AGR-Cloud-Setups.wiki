@@ -5,4 +5,4 @@ Download and install the Microsoft Visual C++ Redistributable Framework from the
 Link: https://aka.ms/vs/17/release/vc_redist.x64.exe
 
 You can find more information at the following link <br>
-Link: https://docs.microsoft.com/de-de/dotnet/core/install/windows?tabs=net60
+Link: https://docs.microsoft.com/de-de/dotnet/core/install/windows?tabs=net60#additional-deps
