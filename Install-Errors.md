@@ -1,7 +1,11 @@
-I get the error message that C++ must be installed. What should I do?
+I get the following error message during installation. How can I fix this?
 
-AnalayticsGate Cloud Reporting requires the .NET Framework this requires the C++ Framework for older Windows versions.
-Download and install the Microsoft Visual C++ Redistributable Framework from the following link. <br>
+<p align=center>
+  <img src="https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/RuntimeError.png" alt="AnalayticsGate Reporting">
+</p>
+
+AnalayticsGate Cloud Reporting requires the .NET Framework this requires a newer C++ Framework for older Windows versions.<br>
+Download and install the Microsoft Visual C++ Redistributable (X64) from the following link. <br>
 Link: https://aka.ms/vs/17/release/vc_redist.x64.exe
 
 You can find more information at the following link <br>
