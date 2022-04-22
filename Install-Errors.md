@@ -1,7 +1,7 @@
 I get the following error message during installation. How can I fix this?
 
 <p align=center>
-  <img src="https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/RuntimeError.png" alt="AnalayticsGate Reporting">
+  <img src="https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/NETRuntimeError.png" alt="AnalayticsGate Reporting">
 </p>
 
 AnalayticsGate Cloud Reporting requires the .NET Framework this requires a newer C++ Framework for older Windows versions.<br>
