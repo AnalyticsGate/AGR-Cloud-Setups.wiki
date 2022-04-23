@@ -34,4 +34,4 @@
 
 ### FAQ
 
-* [Windows Install Errors](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Install-Errors)
+* [Windows Install Errors](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Windows-Install-Errors)
