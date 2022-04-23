@@ -15,4 +15,19 @@ Link: https://docs.microsoft.com/de-de/dotnet/core/install/windows?tabs=net60#ad
 
 I get the following error message when I start the service in a console to debug it. How can I fix this?
 
+<p align=center>
+  <img src="https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/DifferentVersions.png" alt="AnalayticsGate Reporting">
+</p>
 
+AnalyticsGate Cloud Reporting requires .NET Runtime 6 and ASP.NET Core Runtime 6 in the same version to run. Microsoft always ships both with a version upgrade.
+
+This means that if the .NET Runtime version is 6.0.3 and the ASP.NET Core Runtime is 6.0.4, the services will not run because the ASP.NET Core Runtime does not consider the .NET Runtime to be compatible. 
+
+Please download and install ASP.NET Core Runtime 6.x.x and .NET Runtime 6.x.x in the same 64 bit version. See the following screenshot.
+
+The runtimes can be downloaded here.<br>
+Link: https://dotnet.microsoft.com/en-us/download/dotnet/6.0 
+
+<p align=center>
+  <img src="https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/DownloadRuntimes.png" alt="AnalayticsGate Reporting" height=620px>
+</p>
