@@ -10,3 +10,9 @@ Link: https://aka.ms/vs/17/release/vc_redist.x64.exe
 
 You can find more information at the following link <br>
 Link: https://docs.microsoft.com/de-de/dotnet/core/install/windows?tabs=net60#additional-deps
+
+---
+
+I get the following error message when I start the service in a console to debug it. How can I fix this?
+
+
