@@ -1,4 +1,4 @@
-I get the following error message during installation. How can I fix this?
+### I get the following error message during installation. How can I fix this?
 
 <p align=center>
   <img src="https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/NETRuntimeError.png" alt="AnalayticsGate Reporting">
@@ -13,7 +13,7 @@ Link: https://docs.microsoft.com/de-de/dotnet/core/install/windows?tabs=net60#ad
 
 ---
 
-I get the following error message when I start the service in a console to debug it. How can I fix this?
+### I get the following error message when I start the service in a console to debug it. How can I fix this?
 
 <p align=center>
   <img src="https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/DifferentVersions.png" alt="AnalayticsGate Reporting">
