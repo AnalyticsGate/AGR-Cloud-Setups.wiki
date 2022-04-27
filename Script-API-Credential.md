@@ -12,7 +12,7 @@ This parameter describes the type of authentication.
 
 **Description**
 
-The name of the authentication key. This may be different depending on the type of authentication.
+The name of the authentication key. This may vary depending on the type of authentication.
 
 **Example**
 
@@ -22,7 +22,7 @@ The name of the authentication key. This may be different depending on the type 
 
 **Description**
 
-The value of the authentication key. This may be different depending on the type of authentication.
+The value of the authentication key. This may vary depending on the type of authentication.
 
 **Example**
 
@@ -32,7 +32,7 @@ The value of the authentication key. This may be different depending on the type
 
 **Description**
 
-The path to a certificate that is needed to connect. Again, this depends on the connection type.
+The path to a certificate that is needed for the connection. Again, this depends on the connection type.
 
 **Example**
 
@@ -42,7 +42,7 @@ The path to a certificate that is needed to connect. Again, this depends on the 
 
 **Description**
 
-The path to the private key that is needed to connect. Again, this depends on the connection type.
+The path to the private key that is needed for the connection. Again, this depends on the connection type.
 
 **Example**
 
