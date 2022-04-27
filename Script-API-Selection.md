@@ -41,7 +41,7 @@ The name of the field, dimension, or bookmark.
 
 The value of the Qlik object. This option is required if a static filter is used. This option is not required for dynamic filters. For a dynamic filter, you can specify restrictions on the field values to be looped.
 
-**Required:** Yes (by type "dynamic" optional)
+**Required:** Yes (optional with type "dynamic")
 
 **Example**
 
@@ -51,7 +51,7 @@ The value of the Qlik object. This option is required if a static filter is used
 
 **Description**
 
-Sorts the values to looped in ascending (asc) or descending order (desc). Sorting can only be used with the option "type" with the value "dynamic".
+Sorts the values to be looped in ascending (asc) or descending order (desc). Sorting can only be used with the option "type" being "dynamic".
 
 **Default:** none
 
