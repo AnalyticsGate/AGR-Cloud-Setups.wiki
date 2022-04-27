@@ -28,7 +28,7 @@ The FTP server to connect to.
 
 **Description**
 
-The username to connect to the FTP server.
+The username used to connect to the FTP server.
 
 > **Note:** Connection via Anonymous will not be allowed.
 
@@ -42,7 +42,7 @@ The username to connect to the FTP server.
 
 **Description**
 
-The password to connect to the FTP server. The password can also be encrypted in the future. 
+The password used to connect to the FTP server. The password can also be encrypted in the future. 
 
 **Required:** Yes
 
@@ -79,7 +79,7 @@ Turning on encryption by certificate via FTPS.
 
 **Description**
 
-The port to connect to the FTP server.
+The port used to connect to the FTP server.
 
 **Default:** 21
 
