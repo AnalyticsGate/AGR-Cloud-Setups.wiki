@@ -2,7 +2,7 @@
 
 **Description**
 
-The server URL specified in the certificate..
+The server URL specified in the certificate.
 
 **Required:** Yes
 
