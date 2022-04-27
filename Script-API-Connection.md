@@ -112,7 +112,7 @@ List of additional lef license codes. This parameter is intended for special cas
 
 **Description**
 
-List for additional licensing servers for Analytics Gate reporting.
+List of additional licensing servers for AnalyticsGate reporting.
 
 **Example**
 
@@ -128,7 +128,7 @@ List for additional licensing servers for Analytics Gate reporting.
 
 **Description**
 
-List for additional renderer servers for Analytics Gate reporting.
+List of additional renderer servers for AnalyticsGate reporting.
 
 **Example**
 
