@@ -12,7 +12,7 @@
 
 ## Important notes
 
-A service user with administration rights should be set up for the installation under which the services to be installed run.
+The installation requires the services that are installed to run with administration rights. A service user with administration rights should be set up for that.
 
 On Windows Server 2012 and Windows Server 2012 R2 require the installation of the Microsoft Visual C++ Redistributable package.
 [https://aka.ms/vs/17/release/vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe)
