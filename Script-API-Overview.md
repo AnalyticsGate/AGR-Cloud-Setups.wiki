@@ -1,4 +1,4 @@
-This is the script documentation for AnalayticsGate Cloud Reporting.<br>
+This is the script documentation for AnalyticsGate Cloud Reporting.<br>
 You can look up what each parameter means.
 
 * [Config](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Config)
