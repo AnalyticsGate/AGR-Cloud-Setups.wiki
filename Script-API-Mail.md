@@ -16,7 +16,7 @@ Switch delivery by mail on or off.
 
 **Description**
 
-Defines if the report is sent as an attachment or only a notification that the report was created.
+Defines if the report is sent as an attachment or just a notification that the report was created.
 
 **Default:** true
 
@@ -41,10 +41,10 @@ Qlik formulas can be used for the text content.
 
 **Description**
 
-The type or mode of how the mail body text should be formatted.
-*Text:* Format mail text with plain text.
-*Html:* Format mail text with Html.
-*Markdown:* Format mail text with markdown.
+The type or mode of how the mail body text should be formatted.<br>
+*Text:* Format mail text with plain text.<br>
+*Html:* Format mail text with Html.<br>
+*Markdown:* Format mail text with markdown.<br>
 You can find information about the markdown syntax here: https://markdown.de
 
 **Default:** Text
@@ -58,7 +58,7 @@ You can find information about the markdown syntax here: https://markdown.de
 **Description**
 
 The text of the mail message. Qlik formulas can be used.
-To use several lines of text in *text mode*, please use ''' at the beginning and end. If you need a line break in *text mode*, use the following placeholder {n}.
+To use several lines of text in *text mode*, please use ''' at the beginning and end. If you need a line break in *text mode*, use the following placeholder: {n}.
 
 **Required:** Yes
 
@@ -74,7 +74,6 @@ To use several lines of text in *text mode*, please use ''' at the beginning and
 
 **Description**
 
-Recipients of the report.
 The recipient of the report. Multiple recipients can also be specified, separated by commas.
 
 **Required:** Yes
@@ -108,10 +107,6 @@ The BCC recipient of the report. Multiple recipients can also be specified, sepa
     bcc: yourmail@your-server.de,demo@your-server.com
 
 ## mailServer
-
-**Description**
-
-Hier werden alle relevanten Einstellungen zum Mailserver vorgenommen.
 
 **Description**
 
