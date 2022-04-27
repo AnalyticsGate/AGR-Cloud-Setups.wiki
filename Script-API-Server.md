@@ -21,7 +21,7 @@ The location of the server. Can also be specified with country abbreviations.
 ## priority
 
 **Description**
-If there are multiple servers, this parameter can play a role in weighting which server is used first.
+If there are multiple servers, this parameter can play a role in the weighting of which server is used first.
 
 **Example**
 
