@@ -7,8 +7,8 @@
 ### Installation
 
 * [System requirements](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/System-requirements-for-AnalyticsGate-Cloud-Reporting)
-* [Install with Installer](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Install-AnalyticsGate-Cloud-Reporting-by-using-installer)
-* [Uninstall with Installer](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Uninstall-AnalyticsGate-Cloud-Reporting-by-using-installer)
+* [Install by using installer](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Install-AnalyticsGate-Cloud-Reporting-by-using-installer)
+* [Uninstall by using installer](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Uninstall-AnalyticsGate-Cloud-Reporting-by-using-installer)
 * [Manual Installation](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Manual-installation-of-AnalayticsGate-Cloud-Reporting)
 * [Manual Uninstallation](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Manual-uninstallation-of-AnalayticsGate-Cloud-Reporting)
 
