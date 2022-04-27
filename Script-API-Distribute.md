@@ -2,7 +2,7 @@
 
 **Description**
 
-This parameter contains a flexible JSON script. it can be different depending on the delivery type. The following delivery types are listed below.
+This parameter contains a flexible JSON script. It can vary depending on the delivery type. The delivery types are listed below.
 
 **Example**
 
@@ -19,4 +19,4 @@ This parameter contains a flexible JSON script. it can be different depending on
 * [Distribute over Mail](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Mail)
 * [Distribute to Filesystem](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-File)
 * [Distribute over FTP](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Ftp)
-* [Send a status message with a Messenger](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Messenger) (at the time Teams or Slack )
+* [Send a status message with a Messenger](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Messenger) (currently Teams or Slack )
