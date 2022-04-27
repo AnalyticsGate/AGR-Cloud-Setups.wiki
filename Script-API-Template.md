@@ -3,13 +3,13 @@
 **Description**
 
 The path to the template for the report.
-The formats xlsx, xlsb and xlsm can be used.
-Source specifications are possible in three formats, examples of which are given below:
-e.g. content:///ExecutiveDashboard.xlsx - The template is included in the app. 
-e.g. content://[CONTENTLIBARYNAME]/ExecutiveDashboard.xlsm - The template is stored in a content library.
+The formats xlsx, xlsb, and xlsm can be used.
+Source specifications are possible in three formats, examples of which are given below:<br>
+e.g. content:///ExecutiveDashboard.xlsx - The template is included in the app.<br>
+e.g. content://[CONTENTLIBARYNAME]/ExecutiveDashboard.xlsm - The template is stored in a content library.<br>
 e.g. lib://[LIBFOLDER]/ExecutiveDashboard.xlsb - The template is stored in the file system.
 
-**Required:** Yes (Not necessary in notification/alerting mode)
+**Required:** Yes (not necessary in notification/alerting mode)
 
 **Example**
 Use content library
@@ -77,7 +77,7 @@ If an "outputPassword” with encrypted Base64-text is to be used, this paramete
 **Description**
 
 Additional control options for format specific adjustments like encoding or a password.
-see the following links.
+See the following links.
 
 PDF: https://apireference.aspose.com/cells/net/aspose.cells/pdfsaveoptions
 
