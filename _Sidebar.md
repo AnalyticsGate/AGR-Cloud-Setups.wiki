@@ -9,8 +9,8 @@
 * [System requirements](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/System-requirements-for-AnalyticsGate-Cloud-Reporting)
 * [Install by using installer](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Install-AnalyticsGate-Cloud-Reporting-by-using-installer)
 * [Uninstall by using installer](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Uninstall-AnalyticsGate-Cloud-Reporting-by-using-installer)
-* [Manual Installation](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Manual-installation-of-AnalayticsGate-Cloud-Reporting)
-* [Manual Uninstallation](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Manual-uninstallation-of-AnalayticsGate-Cloud-Reporting)
+* [Manual installation](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Manual-installation-of-AnalayticsGate-Cloud-Reporting)
+* [Uninstalling manually](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Uninstalling-AnalayticsGate-Cloud-Reporting-manually)
 
 ### JSON - Script API Objects
 
