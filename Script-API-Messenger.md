@@ -16,7 +16,7 @@ Turn message on or off via Messenger.
  
 **Description**
 
-The messenger type to be used. The following types are available:
+The messenger type to be used. The following types are available:<br>
 *MicrosoftTeams* - Microsoft Teams Messenger<br>
 *Slack* - Slack Messenger
 
