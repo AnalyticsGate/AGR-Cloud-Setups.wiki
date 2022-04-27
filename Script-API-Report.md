@@ -2,7 +2,7 @@
 
 **Description**
 
-Here you can control the general behavior of Analytics Gate Reporting.
+Here, you can control the general behavior of AnalyticsGate Reporting.
 
 **Example**
 
@@ -18,7 +18,7 @@ Here you can control the general behavior of Analytics Gate Reporting.
 
 This parameter is used to configure the settings for the template.
 
-**Required:** Yes (But not in Alerting Mode)
+**Required:** Yes (but not in Alerting Mode)
 
 **Example**
 
@@ -43,7 +43,7 @@ This parameter is used to configure the settings for the template.
 
 **Description**
 
-This parameter contains a flexible JSON script. it can be different depending on the delivery type. 
+This parameter contains a flexible JSON script. It can vary depending on the delivery type. 
 
 **Example**
 
