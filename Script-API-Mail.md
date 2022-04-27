@@ -16,7 +16,7 @@ Switch delivery by mail on or off.
 
 **Description**
 
-Should the report be sent as an attachment or should only a notification be sent that the report was created.
+Defines if the report is sent as an attachment or only a notification that the report was created.
 
 **Default:** true
 
