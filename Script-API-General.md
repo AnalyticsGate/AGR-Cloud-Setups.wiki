@@ -2,9 +2,9 @@
 
 **Description**
 
-The abort time after which the reporting should abort the execution. It is specified in milliseconds.
+The time span after which the reporting should abort the execution. It is specified in seconds.
 
-**Default:** 900  (15 Minuten)
+**Default:** 900  (15 minutes)
 
 **Example**
 
@@ -14,7 +14,7 @@ The abort time after which the reporting should abort the execution. It is speci
 
 **Description**
 
-For the output to Excel, an automatic adjustment of the width and height of all columns and rows can be made. This is needed to display overflowed text in the cells again completely in the report.
+For the output to Excel, an automatic adjustment of the width and height of all columns and rows can be made. This is needed to display overflowing text in the cells again completely in the report.
 
 **Default:** false
 
@@ -26,7 +26,7 @@ For the output to Excel, an automatic adjustment of the width and height of all 
 
 **Description**
 
-Deactivation of the automatic relinking of the data source of pivot tables during a sheet loop. Excel always references the source data when copying a worksheet, but this is often not desired.
+Deactivation of the automatic re-linking of the data source of pivot tables during a sheet loop. Excel always references the source data when copying a worksheet, but this is often not desired.
 
 **Default:** false
 
