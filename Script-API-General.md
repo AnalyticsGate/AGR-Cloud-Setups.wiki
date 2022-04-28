@@ -14,7 +14,7 @@ The time span after which the reporting should abort the execution. It is specif
 
 **Description**
 
-For the output to Excel, an automatic adjustment of the width and height of all columns and rows can be made. This is needed to display overflowing text in the cells again completely in the report.
+For the output to Excel, an automatic adjustment of the width and height of all columns and rows can be made. This is needed to display overflowing text in the cells.
 
 **Default:** false
 
