@@ -1,7 +1,7 @@
 1. Open the Control Panel and select "Programs and Features".
 
 ![DelMenu1](https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/DelMenu1.png) &nbsp; or &nbsp;
-![DelMenu2](https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/DelMenu2.png) &nbsp; or &nbsp;
+![DelMenu2](https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/DelMenu2.png) &nbsp; or <br>
 ![DelMenu3](https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/DelMenu3.png) &nbsp; or &nbsp;
 ![DelMenu4](https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/DelMenu4.png)
 
