@@ -8,7 +8,6 @@ If you use external fonts you have to pay attention to the following points.
   <img src="https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/InstallFonts.png" alt="AnalyticsGate Reporting">
 </p>
 
-* Only "True-Type-Fonts" are supported. 
-* If you use other fonts, you have to convert them via another way before.
+* Only "True-Type-Fonts" are supported. If you use other fonts, you have to convert them via another way before.
 * If the font does not support special characters, e.g. öäüé, the default font is used automatically.
 * Make sure to install the font for all users
