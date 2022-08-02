@@ -4,7 +4,7 @@ If you use external fonts you have to pay attention to the following points.
 
 * If you have installed the font via the right mouse button in Windows Explorer, you must restart the computer afterwards.
 <p align=center>
-  <img src="https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/DifferentVersions.png" alt="AnalyticsGate Reporting">
+  <img src="https://github.com/AnalyticsGate/AGR-Cloud-Setups/blob/main/images/InstallFonts.png" alt="AnalyticsGate Reporting">
 </p>
 * Only "True-Type-Fonts" are supported. 
 * If you use other fonts, you have to convert them via another way before.
