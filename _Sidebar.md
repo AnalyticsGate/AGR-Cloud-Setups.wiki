@@ -35,3 +35,4 @@
 ### FAQ
 
 * [Windows Install Errors](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Windows-Install-Errors)
+* [External Fonts](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Use-external-fonts)
