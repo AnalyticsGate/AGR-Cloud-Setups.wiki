@@ -106,6 +106,18 @@ The BCC recipient of the report. Multiple recipients can also be specified, sepa
 
     bcc: yourmail@your-server.de,demo@your-server.com
 
+## useBase64Password
+
+**Description**
+
+If an "outputPassword” with encrypted Base64-text is to be used, this parameter must be set to "true”.
+
+**Default:** false
+
+**Example**
+
+    useBase64Password: true
+
 ## mailServer
 
 **Description**
