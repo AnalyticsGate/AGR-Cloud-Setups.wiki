@@ -124,7 +124,7 @@ If an "outputPassword” with encrypted Base64-text is to be used, this paramete
 
 Sets the encryption algorithm. The possible choice is AES256 or RSA256.
 * Long texts can only be encrypted with AES256.
-* With RSA you can encrypt only up to 245 characters.
+* With RSA you can encrypt only up to 64 characters.
 
 **Default:** RSA256
 
