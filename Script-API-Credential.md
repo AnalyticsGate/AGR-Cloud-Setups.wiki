@@ -28,6 +28,18 @@ The value of the authentication key. This may vary depending on the type of auth
 
     value: 936DA01F-9ABD-4D9D-80C7-02AF85C822A8
 
+## useBase64Password
+
+**Description**
+
+If an "outputPassword” with encrypted Base64-text is to be used, this parameter must be set to "true”.
+
+**Default:** false
+
+**Example**
+
+    useBase64Password: true
+
 ## cert
 
 **Description**
