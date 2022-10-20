@@ -115,3 +115,29 @@ The delivery mode, the following modes are possible.
 **Example**
 
     mode: DeleteAllFirst
+
+## useBase64Password
+
+**Description**
+
+If an "outputPassword” with encrypted Base64-text is to be used, this parameter must be set to "true”.
+
+**Default:** false
+
+**Example**
+
+    useBase64Password: true
+
+## encryptType
+
+**Description**
+
+Sets the encryption algorithm. The possible choice is AES256 or RSA256.
+* Long texts can only be encrypted with AES256.
+* With RSA you can encrypt only up to 64 characters.
+
+**Default:** RSA256
+
+**Example**
+
+    encryptType: AES256
