@@ -36,3 +36,4 @@
 
 * [Windows Install Errors](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Windows-Install-Errors)
 * [External Fonts](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Use-external-fonts)
+* [Notes when using virus scanner](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Notes-when-using-virus-scanner)
